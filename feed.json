@@ -3,35 +3,105 @@
  "subtitle": "Edit 04 retries",
  "ratio": "0.5625",
  "groups": {
-  "chalet": "Chalet",
-  "mountains": "Mountains"
+  "collar": "Collar adjustment",
+  "her": "Her solo",
+  "profile": "His side profile"
  },
  "order": [
-  "chalet",
-  "mountains"
+  "collar",
+  "her",
+  "profile"
  ],
  "items": [
   {
-   "title": "Continuity retry",
+   "title": "Collar adjustment",
    "tag": "Chalet",
+   "meta": [
+    "Shot 1/3"
+   ],
    "short": "C",
-   "id": "04-chalet-continuity-retry",
-   "group": "chalet",
+   "id": "04-chalet-continuity-retry-shot-1",
+   "group": "collar",
    "kind": "video",
-   "dur": 10.02,
+   "dur": 3.33,
    "audio": false,
    "w": 1080,
    "h": 1920
   },
   {
-   "title": "Middle-shot retry",
+   "title": "Collar adjustment",
    "tag": "Mountains",
    "tagAlt": true,
+   "meta": [
+    "Shot 1/3"
+   ],
    "short": "M",
-   "id": "04-mountains-middle-shot-retry",
-   "group": "mountains",
+   "id": "04-mountains-middle-shot-retry-shot-1",
+   "group": "collar",
    "kind": "video",
-   "dur": 10.02,
+   "dur": 3.22,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Her open shirt and sleeve",
+   "tag": "Chalet",
+   "meta": [
+    "Shot 2/3"
+   ],
+   "short": "C",
+   "id": "04-chalet-continuity-retry-shot-2",
+   "group": "her",
+   "kind": "video",
+   "dur": 3.22,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Her open shirt and sleeve",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Shot 2/3"
+   ],
+   "short": "M",
+   "id": "04-mountains-middle-shot-retry-shot-2",
+   "group": "her",
+   "kind": "video",
+   "dur": 3.08,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "His side profile at the door",
+   "tag": "Chalet",
+   "meta": [
+    "Shot 3/3"
+   ],
+   "short": "C",
+   "id": "04-chalet-continuity-retry-shot-3",
+   "group": "profile",
+   "kind": "video",
+   "dur": 3.47,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "His side profile at the door",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Shot 3/3"
+   ],
+   "short": "M",
+   "id": "04-mountains-middle-shot-retry-shot-3",
+   "group": "profile",
+   "kind": "video",
+   "dur": 3.72,
    "audio": false,
    "w": 1080,
    "h": 1920

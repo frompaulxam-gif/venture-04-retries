@@ -1,0 +1,40 @@
+{
+ "title": "Venture Archives",
+ "subtitle": "Edit 04 retries",
+ "ratio": "0.5625",
+ "groups": {
+  "chalet": "Chalet",
+  "mountains": "Mountains"
+ },
+ "order": [
+  "chalet",
+  "mountains"
+ ],
+ "items": [
+  {
+   "title": "Continuity retry",
+   "tag": "Chalet",
+   "short": "C",
+   "id": "04-chalet-continuity-retry",
+   "group": "chalet",
+   "kind": "video",
+   "dur": 10.02,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Middle-shot retry",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "short": "M",
+   "id": "04-mountains-middle-shot-retry",
+   "group": "mountains",
+   "kind": "video",
+   "dur": 10.02,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  }
+ ]
+}
